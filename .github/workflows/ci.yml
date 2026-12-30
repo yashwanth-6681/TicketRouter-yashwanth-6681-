@@ -120,6 +120,6 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository }}:latest
-            ghcr.io/${{ github.repository }}:${{ github.sha }}
+            ghcr.io/yashwanth-6681/ticketrouter-yashwanth-6681:latest
+            ghcr.io/yashwanth-6681/ticketrouter-yashwanth-6681:${{ github.sha }}
 
